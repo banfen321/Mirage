@@ -1,0 +1,23 @@
+# Project Mirage: Ignore list
+
+# --- Configs (Private keys, users, etc.) ---
+# We keep targets.json as it's the database, but ignore generated server/client configs.
+config/*.json
+!config/targets.json
+
+# --- Docker & Logs ---
+*.log
+docker-compose.override.yml
+.env
+.docker-compose.env
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- System ---
+.DS_Store
+.vscode/
+.idea/
+.history/

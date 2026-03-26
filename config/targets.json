@@ -1,0 +1,878 @@
+{
+    "comment": "Project Mirage: Global Decoy Target Database (195+ Countries).",
+    "global_fallbacks": [
+        "www.samsung.com",
+        "www.mi.com",
+        "www.microsoft.com",
+        "global.mi.com"
+    ],
+    "regions": {
+        "AF": [
+            "www.google.com.af",
+            "www.moi.gov.af",
+            "www.dab.gov.af"
+        ],
+        "AL": [
+            "www.google.al",
+            "www.kryeministria.al",
+            "www.bankofalbania.org"
+        ],
+        "DZ": [
+            "www.google.dz",
+            "www.djaweb.dz",
+            "www.algerietelecom.dz"
+        ],
+        "AD": [
+            "www.andorra.ad",
+            "www.govern.ad",
+            "www.andorratelecom.ad"
+        ],
+        "AO": [
+            "www.google.it.ao",
+            "www.bna.ao",
+            "www.unitel.ao"
+        ],
+        "AG": [
+            "www.ab.gov.ag",
+            "www.google.com.ag"
+        ],
+        "AR": [
+            "www.clarin.com",
+            "www.lanacion.com.ar",
+            "www.mercadolibre.com.ar",
+            "www.bna.com.ar"
+        ],
+        "AM": [
+            "www.gov.am",
+            "www.cba.am",
+            "www.google.am"
+        ],
+        "AU": [
+            "www.abc.net.au",
+            "www.commbank.com.au",
+            "www.telstra.com.au",
+            "www.news.com.au"
+        ],
+        "AT": [
+            "www.orf.at",
+            "www.derstandard.at",
+            "www.sparkasse.at",
+            "www.a1.net"
+        ],
+        "AZ": [
+            "www.bonus.az",
+            "www.cbar.az",
+            "www.google.az"
+        ],
+        "BS": [
+            "www.bahamas.gov.bs",
+            "www.centralbankbahamas.com"
+        ],
+        "BH": [
+            "www.batelco.com",
+            "www.cbb.gov.bh",
+            "www.google.com.bh"
+        ],
+        "BD": [
+            "www.bangladesh.gov.bd",
+            "www.bb.org.bd",
+            "www.google.com.bd"
+        ],
+        "BB": [
+            "www.gov.bb",
+            "www.centralbank.org.bb"
+        ],
+        "BY": [
+            "www.google.by",
+            "www.nbrb.by",
+            "www.beltelecom.by"
+        ],
+        "BE": [
+            "www.proximus.be",
+            "www.kbc.be",
+            "www.hln.be",
+            "www.belgium.be"
+        ],
+        "BZ": [
+            "www.belize.gov.bz",
+            "www.centralbank.org.bz"
+        ],
+        "BJ": [
+            "www.gouv.bj",
+            "www.bceao.int"
+        ],
+        "BT": [
+            "www.bhutan.gov.bt",
+            "www.rma.org.bt"
+        ],
+        "BO": [
+            "www.bcb.gob.bo",
+            "www.google.com.bo",
+            "www.entel.bo"
+        ],
+        "BA": [
+            "www.cbbh.ba",
+            "www.bhtelecom.ba",
+            "www.google.ba"
+        ],
+        "BW": [
+            "www.gov.bw",
+            "www.bankofbotswana.bw"
+        ],
+        "BR": [
+            "www.globo.com",
+            "www.uol.com.br",
+            "www.itau.com.br",
+            "www.gov.br"
+        ],
+        "BN": [
+            "www.bruid.gov.bn",
+            "www.ambd.gov.bn"
+        ],
+        "BG": [
+            "www.abv.bg",
+            "www.bnb.bg",
+            "www.vivacom.bg"
+        ],
+        "BF": [
+            "www.gouvernement.gov.bf",
+            "www.bceao.int"
+        ],
+        "BI": [
+            "www.brb.bi",
+            "www.presidence.gov.bi"
+        ],
+        "CV": [
+            "www.governo.cv",
+            "www.bcv.cv"
+        ],
+        "KH": [
+            "www.nbc.org.kh",
+            "www.google.com.kh"
+        ],
+        "CM": [
+            "www.prc.cm",
+            "www.beac.int"
+        ],
+        "CA": [
+            "www.cbc.ca",
+            "www.rbc.com",
+            "www.td.com",
+            "www.bell.ca"
+        ],
+        "CF": [
+            "www.beac.int"
+        ],
+        "TD": [
+            "www.beac.int",
+            "www.presidence.td"
+        ],
+        "CL": [
+            "www.bancoestado.cl",
+            "www.emol.com",
+            "www.falabella.com",
+            "www.gob.cl"
+        ],
+        "CN": [
+            "www.baidu.com",
+            "www.qq.com",
+            "www.taobao.com",
+            "www.jd.com"
+        ],
+        "CO": [
+            "www.elছিলো.com",
+            "www.bancolombia.com",
+            "www.gov.co",
+            "www.eltiempo.com"
+        ],
+        "KM": [
+            "www.banque-comores.km"
+        ],
+        "CG": [
+            "www.beac.int",
+            "www.gouvernement.cg"
+        ],
+        "CD": [
+            "www.bcc.cd",
+            "www.vodacom.cd"
+        ],
+        "CR": [
+            "www.bccr.fi.cr",
+            "www.google.co.cr",
+            "www.kolbi.cr"
+        ],
+        "CI": [
+            "www.gouv.ci",
+            "www.bceao.int"
+        ],
+        "HR": [
+            "www.hnb.hr",
+            "www.t.ht.hr",
+            "www.index.hr"
+        ],
+        "CU": [
+            "www.bc.gob.cu",
+            "www.etecsa.cu"
+        ],
+        "CY": [
+            "www.centralbank.cy",
+            "www.cyta.com.cy"
+        ],
+        "CZ": [
+            "www.seznam.cz",
+            "www.idnes.cz",
+            "www.csas.cz",
+            "www.kb.cz"
+        ],
+        "DK": [
+            "www.dr.dk",
+            "www.danskebank.dk",
+            "www.borger.dk",
+            "www.yousee.dk"
+        ],
+        "DJ": [
+            "www.centralbank.dj",
+            "www.adjib.dj"
+        ],
+        "DM": [
+            "www.dominica.gov.dm"
+        ],
+        "DO": [
+            "www.bancentral.gov.do",
+            "www.google.com.do",
+            "www.claro.com.do"
+        ],
+        "EC": [
+            "www.bce.fin.ec",
+            "www.google.com.ec",
+            "www.elcomercio.com"
+        ],
+        "EG": [
+            "www.youm7.com",
+            "www.nbe.com.eg",
+            "www.vodafone.com.eg",
+            "www.souq.com"
+        ],
+        "SV": [
+            "www.bcr.gob.sv",
+            "www.google.com.sv",
+            "www.claro.com.sv"
+        ],
+        "GQ": [
+            "www.beac.int",
+            "www.guineaecuatorialpress.com"
+        ],
+        "ER": [
+            "www.shabait.com"
+        ],
+        "EE": [
+            "www.eestipank.ee",
+            "www.telia.ee",
+            "www.delfi.ee"
+        ],
+        "ET": [
+            "www.nbe.gov.et",
+            "www.ethionet.et"
+        ],
+        "FJ": [
+            "www.rbf.gov.fj",
+            "www.fijitimes.com"
+        ],
+        "FI": [
+            "www.yle.fi",
+            "www.op.fi",
+            "www.hs.fi",
+            "www.elisa.fi"
+        ],
+        "FR": [
+            "www.lemonde.fr",
+            "www.orange.fr",
+            "www.bnpparibas.net",
+            "www.service-public.fr"
+        ],
+        "GA": [
+            "www.beac.int",
+            "www.gabontelecom.ga"
+        ],
+        "GM": [
+            "www.cbg.gm",
+            "www.statehouse.gm"
+        ],
+        "GE": [
+            "www.nbg.gov.ge",
+            "www.magticom.ge"
+        ],
+        "DE": [
+            "www.samsung.com",
+            "www.mi.com",
+            "global.mi.com",
+            "www.microsoft.com"
+        ],
+        "GH": [
+            "www.bog.gov.gh",
+            "www.mtn.com.gh"
+        ],
+        "GR": [
+            "www.gov.gr",
+            "www.nbg.gr",
+            "www.cosmote.gr",
+            "www.kathimerini.gr"
+        ],
+        "GD": [
+            "www.gov.gd"
+        ],
+        "GT": [
+            "www.banguat.gob.gt",
+            "www.google.com.gt"
+        ],
+        "GN": [
+            "www.bcrg-guinee.org"
+        ],
+        "GW": [
+            "www.bceao.int"
+        ],
+        "GY": [
+            "www.bankofguyana.org.gy"
+        ],
+        "HT": [
+            "www.brh.net",
+            "www.digicelgroup.com"
+        ],
+        "HN": [
+            "www.bch.hn",
+            "www.google.hn"
+        ],
+        "HK": [
+            "www.hsbc.com.hk",
+            "www.scmp.com",
+            "www.mtr.com.hk",
+            "www.hangseng.com"
+        ],
+        "HU": [
+            "www.otpbank.hu",
+            "www.index.hu",
+            "www.telekom.hu",
+            "www.gov.hu"
+        ],
+        "IS": [
+            "www.cb.is",
+            "www.mbl.is",
+            "www.siminn.is"
+        ],
+        "IN": [
+            "www.indiatimes.com",
+            "www.icicibank.com",
+            "www.flipkart.com",
+            "www.hdfcbank.com"
+        ],
+        "ID": [
+            "www.bca.co.id",
+            "www.tokopedia.com",
+            "www.kompas.com",
+            "www.telkomsel.com"
+        ],
+        "IR": [
+            "www.cbi.ir",
+            "www.mci.ir"
+        ],
+        "IQ": [
+            "www.cbi.iq",
+            "www.asiacell.com"
+        ],
+        "IE": [
+            "www.rte.ie",
+            "www.gov.ie",
+            "www.bankofireland.com",
+            "www.aib.ie"
+        ],
+        "IL": [
+            "www.ynet.co.il",
+            "www.leumi.co.il",
+            "www.gov.il",
+            "www.haaretz.co.il"
+        ],
+        "IT": [
+            "www.repubblica.it",
+            "www.tim.it",
+            "www.poste.it",
+            "www.corriere.it"
+        ],
+        "JM": [
+            "www.boj.org.jm",
+            "www.digicelgroup.com"
+        ],
+        "JP": [
+            "www.yahoo.co.jp",
+            "www.rakuten.co.jp",
+            "www.softbank.jp",
+            "www.docomo.ne.jp"
+        ],
+        "JO": [
+            "www.cbj.gov.jo",
+            "www.orange.jo"
+        ],
+        "KZ": [
+            "www.nationalbank.kz",
+            "www.kcell.kz",
+            "www.kolesa.kz"
+        ],
+        "KE": [
+            "www.centralbank.go.ke",
+            "www.safaricom.co.ke",
+            "www.nation.africa"
+        ],
+        "KI": [
+            "www.mfed.gov.ki"
+        ],
+        "KP": [
+            "www.kcna.kp"
+        ],
+        "KR": [
+            "www.naver.com",
+            "www.samsung.com",
+            "www.kbstar.com",
+            "www.kt.com"
+        ],
+        "KW": [
+            "www.cbk.gov.kw",
+            "www.zain.com"
+        ],
+        "KG": [
+            "www.nbkr.kg",
+            "www.akipress.org"
+        ],
+        "LA": [
+            "www.bol.gov.la",
+            "www.laotel.com"
+        ],
+        "LV": [
+            "www.bank.lv",
+            "www.lmt.lv",
+            "www.delfi.lv"
+        ],
+        "LB": [
+            "www.bdl.gov.lb",
+            "www.alfa.com.lb"
+        ],
+        "LS": [
+            "www.centralbank.org.ls"
+        ],
+        "LR": [
+            "www.cbl.org.lr"
+        ],
+        "LY": [
+            "www.cbl.gov.ly",
+            "www.ltt.ly"
+        ],
+        "LI": [
+            "www.llv.li",
+            "www.telecom.li"
+        ],
+        "LT": [
+            "www.lb.lt",
+            "www.telia.lt",
+            "www.delfi.lt"
+        ],
+        "LU": [
+            "www.bcl.lu",
+            "www.post.lu",
+            "www.wort.lu"
+        ],
+        "MG": [
+            "www.banky-foibe.mg",
+            "www.telma.mg"
+        ],
+        "MW": [
+            "www.rbm.mw",
+            "www.tnm.co.mw"
+        ],
+        "MY": [
+            "www.maybank2u.com.my",
+            "www.shopee.com.my",
+            "www.star.com.my",
+            "www.celcom.com.my"
+        ],
+        "MV": [
+            "www.mma.gov.mv",
+            "www.dhiraagu.com.mv"
+        ],
+        "ML": [
+            "www.bceao.int",
+            "www.orange.ml"
+        ],
+        "MT": [
+            "www.centralbankmalta.org",
+            "www.timesofmalta.com"
+        ],
+        "MH": [
+            "www.rmi-embassy.co.jp"
+        ],
+        "MR": [
+            "www.bcm.mr",
+            "www.mauritel.mr"
+        ],
+        "MU": [
+            "www.bom.mu",
+            "www.telecom.mu"
+        ],
+        "MX": [
+            "www.gob.mx",
+            "www.bbva.mx",
+            "www.telcel.com",
+            "www.eluniversal.com.mx"
+        ],
+        "FM": [
+            "www.fsmgov.org"
+        ],
+        "MD": [
+            "www.bnm.md",
+            "www.moldtelecom.md"
+        ],
+        "MC": [
+            "www.gouv.mc",
+            "www.monaco-telecom.mc"
+        ],
+        "MN": [
+            "www.mongolbank.mn",
+            "www.gogo.mn"
+        ],
+        "ME": [
+            "www.cb-cg.org",
+            "www.telekom.me"
+        ],
+        "MA": [
+            "www.bkam.ma",
+            "www.iam.ma",
+            "www.hespress.com"
+        ],
+        "MZ": [
+            "www.bancomoc.mz",
+            "www.mcel.co.mz"
+        ],
+        "MM": [
+            "www.cbm.gov.mm"
+        ],
+        "NA": [
+            "www.bon.com.na",
+            "www.telecom.na"
+        ],
+        "NR": [
+            "www.naurugov.nr"
+        ],
+        "NP": [
+            "www.nrb.org.np",
+            "www.ntc.net.np"
+        ],
+        "NL": [
+            "www.telegraaf.nl",
+            "www.kpn.com",
+            "www.rabobank.nl",
+            "www.ing.nl"
+        ],
+        "NZ": [
+            "www.stuff.co.nz",
+            "www.anz.co.nz",
+            "www.govt.nz",
+            "www.spark.co.nz"
+        ],
+        "NI": [
+            "www.bcn.gob.ni",
+            "www.claro.com.ni"
+        ],
+        "NE": [
+            "www.bceao.int",
+            "www.nigertelecoms.ne"
+        ],
+        "NG": [
+            "www.punchng.com",
+            "www.gtbank.com",
+            "www.mtn.ng",
+            "www.vanguardngr.com"
+        ],
+        "NO": [
+            "www.nrk.no",
+            "www.dnb.no",
+            "www.vg.no",
+            "www.telenor.no"
+        ],
+        "OM": [
+            "www.cbo.gov.om",
+            "www.omantel.om"
+        ],
+        "PK": [
+            "www.sbp.org.pk",
+            "www.ptcl.com.pk",
+            "www.dawn.com"
+        ],
+        "PW": [
+            "www.palaugov.pw"
+        ],
+        "PA": [
+            "www.mef.gob.pa",
+            "www.cwpanama.com"
+        ],
+        "PG": [
+            "www.bankpng.gov.pg"
+        ],
+        "PY": [
+            "www.bcp.gov.py",
+            "www.tigo.com.py"
+        ],
+        "PE": [
+            "www.gob.pe",
+            "www.bcp.com.pe",
+            "www.elcomercio.pe",
+            "www.sunat.gob.pe"
+        ],
+        "PH": [
+            "www.bdo.com.ph",
+            "www.rappler.com",
+            "www.globe.com.ph",
+            "www.lazada.com.ph"
+        ],
+        "PL": [
+            "www.onet.pl",
+            "www.gov.pl",
+            "www.pkobp.pl",
+            "www.wp.pl"
+        ],
+        "PT": [
+            "www.cgd.pt",
+            "www.sapo.pt",
+            "www.meo.pt",
+            "www.publico.pt"
+        ],
+        "QA": [
+            "www.qcb.gov.qa",
+            "www.ooredoo.qa"
+        ],
+        "RO": [
+            "www.emag.ro",
+            "www.bancatransilvania.ro",
+            "www.digi.ro",
+            "www.gov.ro"
+        ],
+        "RU": [
+            "www.yandex.ru",
+            "www.sberbank.ru",
+            "www.ozon.ru",
+            "www.gosuslugi.ru"
+        ],
+        "RW": [
+            "www.bnr.rw",
+            "www.mtn.co.rw"
+        ],
+        "KN": [
+            "www.eccb-centralbank.org"
+        ],
+        "LC": [
+            "www.govt.lc"
+        ],
+        "VC": [
+            "www.gov.vc"
+        ],
+        "WS": [
+            "www.cbs.gov.ws"
+        ],
+        "SM": [
+            "www.bcsm.sm"
+        ],
+        "ST": [
+            "www.bcstp.st"
+        ],
+        "SA": [
+            "www.sabq.org",
+            "www.stc.com.sa",
+            "www.alrajhibank.com.sa",
+            "www.moi.gov.sa"
+        ],
+        "SN": [
+            "www.bceao.int",
+            "www.orange.sn"
+        ],
+        "RS": [
+            "www.nbs.rs",
+            "www.mts.rs",
+            "www.b92.net"
+        ],
+        "SC": [
+            "www.cbs.sc"
+        ],
+        "SL": [
+            "www.bsl.gov.sl"
+        ],
+        "SG": [
+            "www.dbs.com.sg",
+            "www.singtel.com",
+            "www.straitstimes.com",
+            "www.lazada.sg"
+        ],
+        "SK": [
+            "www.nbs.sk",
+            "www.telekom.sk",
+            "www.sme.sk"
+        ],
+        "SI": [
+            "www.bsi.si",
+            "www.telekom.si",
+            "www.24ur.com"
+        ],
+        "SB": [
+            "www.cbsi.com.sb"
+        ],
+        "SO": [
+            "www.centralbank.gov.so"
+        ],
+        "ZA": [
+            "www.news24.com",
+            "www.standardbank.co.za",
+            "www.vodacom.co.za",
+            "www.fnb.co.za"
+        ],
+        "SS": [
+            "www.bankofsouthsudan.org"
+        ],
+        "ES": [
+            "www.elpais.com",
+            "www.caixabank.es",
+            "www.rtve.es",
+            "www.bbva.es"
+        ],
+        "LK": [
+            "www.cbsl.gov.lk",
+            "www.slt.lk"
+        ],
+        "SD": [
+            "www.cbos.gov.sd"
+        ],
+        "SR": [
+            "www.cbvs.sr"
+        ],
+        "SE": [
+            "www.swedbank.se",
+            "www.svt.se",
+            "www.telia.se",
+            "www.regeringen.se"
+        ],
+        "CH": [
+            "www.sbb.ch",
+            "www.admin.ch",
+            "www.ubs.com",
+            "www.swisscom.ch"
+        ],
+        "SY": [
+            "www.banquecentrale.gov.sy"
+        ],
+        "TW": [
+            "www.yahoo.com.tw",
+            "www.pchome.com.tw",
+            "www.cht.com.tw",
+            "www.cathaybk.com.tw"
+        ],
+        "TJ": [
+            "www.nbt.tj",
+            "www.somon.tj"
+        ],
+        "TZ": [
+            "www.bot.go.tz",
+            "www.vodacom.co.tz"
+        ],
+        "TH": [
+            "www.scb.co.th",
+            "www.sanook.com",
+            "www.ais.th",
+            "www.bangkokbank.com"
+        ],
+        "TL": [
+            "www.bancocentral.tl"
+        ],
+        "TG": [
+            "www.bceao.int",
+            "www.togocel.tg"
+        ],
+        "TO": [
+            "www.reservebank.to"
+        ],
+        "TT": [
+            "www.central-bank.org.tt",
+            "www.bstt.co.tt"
+        ],
+        "TN": [
+            "www.bct.gov.tn",
+            "www.orange.tn"
+        ],
+        "TR": [
+            "www.hurriyet.com.tr",
+            "www.turkcell.com.tr",
+            "www.sahibinden.com",
+            "www.milliyet.com.tr"
+        ],
+        "TM": [
+            "www.cbt.tm"
+        ],
+        "TV": [
+            "www.tuvaluislands.com"
+        ],
+        "UG": [
+            "www.bou.or.ug",
+            "www.mtn.co.ug"
+        ],
+        "UA": [
+            "www.privatbank.ua",
+            "www.ukr.net",
+            "www.olx.ua",
+            "www.rozetka.com.ua"
+        ],
+        "AE": [
+            "www.khaleejtimes.com",
+            "www.emiratesnbd.com",
+            "www.etisalat.ae",
+            "www.gulfnews.com"
+        ],
+        "GB": [
+            "www.bbc.co.uk",
+            "www.gov.uk",
+            "www.hsbc.co.uk",
+            "www.bt.com"
+        ],
+        "US": [
+            "www.nytimes.com",
+            "www.chase.com",
+            "www.bankofamerica.com",
+            "www.microsoft.com"
+        ],
+        "UY": [
+            "www.bcu.gub.uy",
+            "www.antel.com.uy",
+            "www.elpais.com.uy"
+        ],
+        "UZ": [
+            "www.cbu.uz",
+            "www.gazeta.uz"
+        ],
+        "VU": [
+            "www.rbv.gov.vu"
+        ],
+        "VE": [
+            "www.bcv.org.ve",
+            "www.cantv.com.ve"
+        ],
+        "VN": [
+            "www.vnexpress.net",
+            "www.vcb.com.vn",
+            "www.shopee.vn",
+            "www.zingnews.vn"
+        ],
+        "YE": [
+            "www.centralbank.gov.ye"
+        ],
+        "ZM": [
+            "www.boz.zm",
+            "www.mtn.zm"
+        ],
+        "ZW": [
+            "www.rbz.co.zw",
+            "www.econet.co.zw"
+        ]
+    }
+}
