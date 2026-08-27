@@ -59,6 +59,17 @@ def get_public_ip():
     except Exception:
         return ""
 
+YOUTUBE_DOMAINS = [
+    "youtube.com",
+    "youtu.be",
+    "googlevideo.com",
+    "ytimg.com",
+    "youtubei.googleapis.com",
+    "youtube-nocookie.com",
+    "youtubekids.com",
+]
+
+
 def create_server_config(users, private_key, dest_sni, short_ids):
     inbound = {
         "type": "vless",
@@ -98,7 +109,14 @@ def create_server_config(users, private_key, dest_sni, short_ids):
         "outbounds": [
             {"type": "direct", "tag": "direct"},
             {"type": "block", "tag": "block"}
-        ]
+        ],
+        "route": {
+            "rules": [
+                # Self-imposed YouTube block. Server-side so it applies to
+                # every client of this proxy, regardless of their own config.
+                {"domain_suffix": YOUTUBE_DOMAINS, "action": "reject"}
+            ]
+        }
     }
     return config
 
